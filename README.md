@@ -4,6 +4,8 @@ A free decision guide and a 24-hour early-warning template for manufacturers of 
 
 Article 14 reporting has applied since **11 September 2026**. If a vulnerability in your product is being actively exploited, or a severe incident affects it, the clock starts the moment you become aware: **24 hours** for the early warning, **72 hours** for the detailed notification.
 
+**Work out your own deadlines:** free online calculator (24 h, 72 h and final report, with weekend warnings and a calendar file): https://cra-article14-kit.dzpage-studio.workers.dev/article-14-deadline-calculator/
+
 ## What is inside
 
 | File | What it is |
@@ -15,7 +17,9 @@ Article 14 reporting has applied since **11 September 2026**. If a vulnerability
 
 Prefer to have the files sent to your inbox? The same kit is available as a free download on Payhip: https://payhip.com/b/xhMeB
 
-Need the complete pack? The Full Pack adds the 72-hour notification, two final-report templates, a user advisory template, three worked examples, roles and on-call guidance, and a register that works out every deadline (paid, one company licence): https://payhip.com/b/INbz2
+## The Full Pack
+
+The Full Pack adds the 72-hour notification, two final-report templates, a user advisory template, three worked examples, roles and on-call guidance, and a register that works out every deadline (paid, one company licence). See what is inside: https://cra-article14-kit.dzpage-studio.workers.dev/
 
 ## Who this is for
 
