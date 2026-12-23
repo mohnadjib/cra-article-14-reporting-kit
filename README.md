@@ -37,11 +37,11 @@ Manufacturers (hardware or software) of products with digital elements sold in t
 
 - ENISA, CRA Single Reporting Platform: https://www.enisa.europa.eu/cra-srp/
 - Regulation (EU) 2024/2847: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
-- Field lists and practical tips also draw on third-party guides (cyberresilienceact.eu, BD Emerson). Check exact field names and character limits in ENISA's SRP Glossary before you file.
+- Early-warning fields follow ENISA's SRP Glossary version 1.8 (21 December 2026). Practical tips also draw on third-party guides (cyberresilienceact.eu, BD Emerson). Check the current glossary before you file.
 
 ## Important
 
-This kit is a practical aid, **not legal advice**. It reflects ENISA's published FAQ and third-party guides as of 12 November 2026. Rules and platform fields can change: check the Regulation and ENISA's pages before you file.
+This kit is a practical aid, **not legal advice**. It reflects ENISA's published FAQ and third-party guides as of 12 November 2026, with the platform fields updated on 23 December 2026 (version 1.1). Rules and platform fields can change: check the Regulation and ENISA's pages before you file.
 
 ## Use
 
